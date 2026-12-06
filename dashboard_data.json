@@ -1,40 +1,40 @@
 {
     "metadata": {
         "total_cursos_analizados": 63,
-        "total_encuestas_historicas": 4514,
+        "total_encuestas_historicas": 4517,
         "total_estudiantes_unicos": 8688,
         "cursos_activos": 16
     },
     "kpis_globales": {
-        "chs_promedio_secretaria": 59.3,
+        "chs_promedio_secretaria": 59.4,
         "nps_global": 74.0
     },
     "demografia_global": {
         "Sexo": {
-            "Femenino": 3307,
-            "Masculino": 1202,
+            "Femenino": 3309,
+            "Masculino": 1203,
             "Intersexual": 5
         },
         "Perfil": {
-            "Área de la salud": 3096,
+            "Área de la salud": 3099,
             "Estudiante": 967,
             "Otro": 451
         },
         "Curso de Vida": {
-            "Adultez (29 - 59 años)": 2570,
+            "Adultez (29 - 59 años)": 2572,
             "Adolescencia (12 - 17 años)": 971,
-            "Juventud (18 - 28 años)": 793,
+            "Juventud (18 - 28 años)": 794,
             "Vejez (60 años o más)": 180
         },
         "Comuna": {
             "COMUNA 17": 495,
-            "COMUNA 1": 267,
+            "COMUNA 1": 268,
             "COMUNA 19": 255,
             "COMUNA 10": 231,
             "COMUNA 2": 225,
             "COMUNA 15": 200,
             "COMUNA 6": 191,
-            "COMUNA 18": 181,
+            "COMUNA 18": 182,
             "COMUNA 16": 168,
             "COMUNA 5": 162,
             "COMUNA 14": 144,
@@ -44,12 +44,12 @@
             "COMUNA 3": 126,
             "COMUNA 13": 125,
             "COMUNA 7": 125,
-            "COMUNA 22": 124,
             "COMUNA 12": 124,
+            "COMUNA 22": 124,
             "COMUNA 4": 113,
             "COMUNA 20": 95,
             "COMUNA 9": 75,
-            "C. DE PANCE": 45,
+            "C. DE PANCE": 46,
             "C. DE LA BUITRERA": 18,
             "C. DE EL HORMIGUERO": 15,
             "C. DE EL SALADITO": 10,
@@ -91,8 +91,8 @@
             "C. DE LA LEONERA": 1
         },
         "Escolaridad": {
-            "Pregrado": 1943,
-            "Bachiller": 1363,
+            "Pregrado": 1945,
+            "Bachiller": 1364,
             "Postgrado": 1124,
             "Ninguna": 84
         }
@@ -2884,10 +2884,10 @@
             "Nombre_Curso": "ATENCIÓN INTEGRAL A PERSONAS CON ENFERMEDAD DE HANSEN - 2026 - 01",
             "ID_Moodle_Original": "aihansen_012026",
             "Total_Inscritos": 194,
-            "Tasa_Finalizacion_%": 13.9,
-            "Tasa_Abandono_%": 23.2,
-            "Tasa_Inactividad_%": 62.9,
-            "Tiempo_Maximo_Dias": 6.9,
+            "Tasa_Finalizacion_%": 15.5,
+            "Tasa_Abandono_%": 22.2,
+            "Tasa_Inactividad_%": 62.4,
+            "Tiempo_Maximo_Dias": 8.4,
             "Es_Activo": true,
             "Total_Encuestas": 0.0,
             "ISG_Promedio": 0.0,
@@ -2895,7 +2895,7 @@
             "IUP_Promedio": 0.0,
             "UX_Promedio": 0.0,
             "e_NPS": 0.0,
-            "Salud_Curso_CHS": 13.9,
+            "Salud_Curso_CHS": 15.5,
             "Curso_Base": "ATENCIÓN INTEGRAL A PERSONAS CON ENFERMEDAD DE HANSEN",
             "Edicion": "2026 - Cohorte 1",
             "Demografia": {
@@ -8704,9 +8704,9 @@
             "Nombre_Curso": "SALUD MENTAL Y SPA: ESTRATEGIAS INTERSECTORIALES DE PREVENCIÓN - 2026 - 01",
             "ID_Moodle_Original": "prevencion_012026",
             "Total_Inscritos": 1043,
-            "Tasa_Finalizacion_%": 89.2,
+            "Tasa_Finalizacion_%": 90.2,
             "Tasa_Abandono_%": 1.0,
-            "Tasa_Inactividad_%": 9.9,
+            "Tasa_Inactividad_%": 8.8,
             "Tiempo_Maximo_Dias": 40.6,
             "Es_Activo": true,
             "Total_Encuestas": 9.0,
@@ -8715,7 +8715,7 @@
             "IUP_Promedio": 4.888888888888889,
             "UX_Promedio": 4.888888888888889,
             "e_NPS": 100.0,
-            "Salud_Curso_CHS": 94.3,
+            "Salud_Curso_CHS": 94.7,
             "Curso_Base": "SALUD MENTAL Y SPA: ESTRATEGIAS INTERSECTORIALES DE PREVENCIÓN",
             "Edicion": "2026 - Cohorte 1",
             "Demografia": {
@@ -22755,8 +22755,8 @@
             "ID_Moodle_Original": "pir_sspm_2025",
             "Total_Inscritos": 1329,
             "Tasa_Finalizacion_%": 82.4,
-            "Tasa_Abandono_%": 2.2,
-            "Tasa_Inactividad_%": 15.4,
+            "Tasa_Abandono_%": 2.3,
+            "Tasa_Inactividad_%": 15.3,
             "Tiempo_Maximo_Dias": 423.9,
             "Es_Activo": true,
             "Total_Encuestas": 652.0,
