@@ -1,34 +1,34 @@
 {
     "metadata": {
         "total_cursos_analizados": 64,
-        "total_encuestas_historicas": 4551,
+        "total_encuestas_historicas": 4553,
         "total_estudiantes_unicos": 8696,
-        "cursos_activos": 15
+        "cursos_activos": 16
     },
     "kpis_globales": {
-        "chs_promedio_secretaria": 59.7,
+        "chs_promedio_secretaria": 59.8,
         "nps_global": 74.5
     },
     "demografia_global": {
         "Sexo": {
-            "Femenino": 3339,
-            "Masculino": 1207,
+            "Femenino": 3340,
+            "Masculino": 1208,
             "Intersexual": 5
         },
         "Perfil": {
-            "Área de la salud": 3127,
+            "Área de la salud": 3129,
             "Estudiante": 970,
             "Otro": 454
         },
         "Curso de Vida": {
-            "Adultez (29 - 59 años)": 2596,
+            "Adultez (29 - 59 años)": 2598,
             "Adolescencia (12 - 17 años)": 971,
             "Juventud (18 - 28 años)": 802,
             "Vejez (60 años o más)": 182
         },
         "Comuna": {
-            "COMUNA 17": 502,
-            "COMUNA 1": 273,
+            "COMUNA 17": 503,
+            "COMUNA 1": 274,
             "COMUNA 19": 257,
             "COMUNA 10": 231,
             "COMUNA 2": 226,
@@ -42,8 +42,8 @@
             "COMUNA 21": 139,
             "COMUNA 11": 135,
             "COMUNA 3": 128,
-            "COMUNA 22": 126,
             "COMUNA 7": 126,
+            "COMUNA 22": 126,
             "COMUNA 12": 125,
             "COMUNA 13": 125,
             "COMUNA 4": 113,
@@ -93,7 +93,7 @@
         "Escolaridad": {
             "Pregrado": 1963,
             "Bachiller": 1368,
-            "Postgrado": 1136,
+            "Postgrado": 1138,
             "Ninguna": 84
         }
     },
@@ -2884,10 +2884,10 @@
             "Nombre_Curso": "ATENCIÓN INTEGRAL A PERSONAS CON ENFERMEDAD DE HANSEN - 2026 - 01",
             "ID_Moodle_Original": "aihansen_012026",
             "Total_Inscritos": 194,
-            "Tasa_Finalizacion_%": 27.3,
-            "Tasa_Abandono_%": 16.5,
+            "Tasa_Finalizacion_%": 28.9,
+            "Tasa_Abandono_%": 14.9,
             "Tasa_Inactividad_%": 56.2,
-            "Tiempo_Maximo_Dias": 13.4,
+            "Tiempo_Maximo_Dias": 14.7,
             "Es_Activo": true,
             "Total_Encuestas": 0.0,
             "ISG_Promedio": 0.0,
@@ -2895,7 +2895,7 @@
             "IUP_Promedio": 0.0,
             "UX_Promedio": 0.0,
             "e_NPS": 0.0,
-            "Salud_Curso_CHS": 27.3,
+            "Salud_Curso_CHS": 28.9,
             "Curso_Base": "ATENCIÓN INTEGRAL A PERSONAS CON ENFERMEDAD DE HANSEN",
             "Edicion": "2026 - Cohorte 1",
             "Demografia": {
@@ -71898,18 +71898,18 @@
             "Nombre_Curso": "ESTRATEGIAS DE INCLUSIÓN SOCIAL, PROMOCIÓN DE LA SALUD MENTAL Y EL ABORDAJE DEL CONSUMO DE SUSTANCIAS PSICOACTIVAS - 2026 - 01",
             "ID_Moodle_Original": "inclusion_012026",
             "Total_Inscritos": 23,
-            "Tasa_Finalizacion_%": 0.0,
+            "Tasa_Finalizacion_%": 4.3,
             "Tasa_Abandono_%": 0.0,
-            "Tasa_Inactividad_%": 100.0,
+            "Tasa_Inactividad_%": 95.7,
             "Tiempo_Maximo_Dias": 0.0,
-            "Es_Activo": false,
+            "Es_Activo": true,
             "Total_Encuestas": 0.0,
             "ISG_Promedio": 0.0,
             "ICD_Promedio": 0.0,
             "IUP_Promedio": 0.0,
             "UX_Promedio": 0.0,
             "e_NPS": 0.0,
-            "Salud_Curso_CHS": 0.0,
+            "Salud_Curso_CHS": 4.3,
             "Curso_Base": "ESTRATEGIAS DE INCLUSIÓN SOCIAL, PROMOCIÓN DE LA SALUD MENTAL Y EL ABORDAJE DEL CONSUMO DE SUSTANCIAS PSICOACTIVAS",
             "Edicion": "2026 - Cohorte 1",
             "Demografia": {
