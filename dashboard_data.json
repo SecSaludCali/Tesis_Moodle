@@ -1,52 +1,52 @@
 {
     "metadata": {
         "total_cursos_analizados": 64,
-        "total_encuestas_historicas": 4555,
+        "total_encuestas_historicas": 4565,
         "total_estudiantes_unicos": 8696,
         "cursos_activos": 16
     },
     "kpis_globales": {
-        "chs_promedio_secretaria": 59.8,
+        "chs_promedio_secretaria": 59.9,
         "nps_global": 74.5
     },
     "demografia_global": {
         "Sexo": {
-            "Femenino": 3342,
-            "Masculino": 1208,
+            "Femenino": 3351,
+            "Masculino": 1209,
             "Intersexual": 5
         },
         "Perfil": {
-            "Área de la salud": 3131,
+            "Área de la salud": 3141,
             "Estudiante": 970,
             "Otro": 454
         },
         "Curso de Vida": {
-            "Adultez (29 - 59 años)": 2600,
+            "Adultez (29 - 59 años)": 2606,
             "Adolescencia (12 - 17 años)": 971,
-            "Juventud (18 - 28 años)": 802,
+            "Juventud (18 - 28 años)": 806,
             "Vejez (60 años o más)": 182
         },
         "Comuna": {
             "COMUNA 17": 503,
-            "COMUNA 1": 275,
+            "COMUNA 1": 276,
             "COMUNA 19": 257,
-            "COMUNA 10": 232,
+            "COMUNA 10": 233,
             "COMUNA 2": 226,
-            "COMUNA 15": 201,
-            "COMUNA 6": 192,
+            "COMUNA 15": 202,
+            "COMUNA 6": 194,
             "COMUNA 18": 183,
             "COMUNA 16": 168,
             "COMUNA 5": 165,
             "COMUNA 8": 144,
             "COMUNA 14": 144,
             "COMUNA 21": 139,
-            "COMUNA 11": 135,
-            "COMUNA 3": 128,
+            "COMUNA 11": 137,
+            "COMUNA 3": 129,
             "COMUNA 7": 126,
             "COMUNA 22": 126,
-            "COMUNA 12": 125,
+            "COMUNA 12": 126,
             "COMUNA 13": 125,
-            "COMUNA 4": 113,
+            "COMUNA 4": 114,
             "COMUNA 20": 96,
             "COMUNA 9": 75,
             "C. DE PANCE": 48,
@@ -91,9 +91,9 @@
             "C. DE LA LEONERA": 1
         },
         "Escolaridad": {
-            "Pregrado": 1964,
-            "Bachiller": 1368,
-            "Postgrado": 1139,
+            "Pregrado": 1968,
+            "Bachiller": 1370,
+            "Postgrado": 1143,
             "Ninguna": 84
         }
     },
@@ -2884,10 +2884,10 @@
             "Nombre_Curso": "ATENCIÓN INTEGRAL A PERSONAS CON ENFERMEDAD DE HANSEN - 2026 - 01",
             "ID_Moodle_Original": "aihansen_012026",
             "Total_Inscritos": 194,
-            "Tasa_Finalizacion_%": 29.4,
-            "Tasa_Abandono_%": 14.9,
-            "Tasa_Inactividad_%": 55.7,
-            "Tiempo_Maximo_Dias": 14.7,
+            "Tasa_Finalizacion_%": 34.0,
+            "Tasa_Abandono_%": 12.9,
+            "Tasa_Inactividad_%": 53.1,
+            "Tiempo_Maximo_Dias": 17.0,
             "Es_Activo": true,
             "Total_Encuestas": 0.0,
             "ISG_Promedio": 0.0,
@@ -2895,7 +2895,7 @@
             "IUP_Promedio": 0.0,
             "UX_Promedio": 0.0,
             "e_NPS": 0.0,
-            "Salud_Curso_CHS": 29.4,
+            "Salud_Curso_CHS": 34.0,
             "Curso_Base": "ATENCIÓN INTEGRAL A PERSONAS CON ENFERMEDAD DE HANSEN",
             "Edicion": "2026 - Cohorte 1",
             "Demografia": {
@@ -22960,7 +22960,7 @@
             "Total_Inscritos": 1329,
             "Tasa_Finalizacion_%": 83.1,
             "Tasa_Abandono_%": 2.3,
-            "Tasa_Inactividad_%": 14.7,
+            "Tasa_Inactividad_%": 14.6,
             "Tiempo_Maximo_Dias": 423.9,
             "Es_Activo": true,
             "Total_Encuestas": 652.0,
@@ -36122,35 +36122,35 @@
             "Nombre_Curso": "SELLO DE NO DISCRIMINACIÓN - 2025 - 01",
             "ID_Moodle_Original": "sello_012025",
             "Total_Inscritos": 1383,
-            "Tasa_Finalizacion_%": 78.5,
-            "Tasa_Abandono_%": 2.4,
-            "Tasa_Inactividad_%": 19.1,
+            "Tasa_Finalizacion_%": 78.7,
+            "Tasa_Abandono_%": 2.3,
+            "Tasa_Inactividad_%": 19.0,
             "Tiempo_Maximo_Dias": 439.2,
             "Es_Activo": true,
-            "Total_Encuestas": 756.0,
-            "ISG_Promedio": 4.55962555962556,
-            "ICD_Promedio": 4.4836860670194,
-            "IUP_Promedio": 4.644179894179894,
-            "UX_Promedio": 4.565476190476191,
-            "e_NPS": 59.9,
-            "Salud_Curso_CHS": 86.5,
+            "Total_Encuestas": 757.0,
+            "ISG_Promedio": 4.560207296006503,
+            "ICD_Promedio": 4.484368119771026,
+            "IUP_Promedio": 4.644649933949802,
+            "UX_Promedio": 4.566050198150594,
+            "e_NPS": 60.0,
+            "Salud_Curso_CHS": 86.6,
             "Curso_Base": "SELLO DE NO DISCRIMINACIÓN",
             "Edicion": "2025 - Cohorte 1",
             "Demografia": {
                 "Sexo": {
-                    "Femenino": 501,
+                    "Femenino": 502,
                     "Intersexual": 1,
                     "Masculino": 254
                 },
                 "Perfil": {
                     "Estudiante": 18,
                     "Otro": 184,
-                    "Área de la salud": 554
+                    "Área de la salud": 555
                 },
                 "Edad": {
                     "Adolescencia (12 - 17 años)": 0,
                     "Adultez (29 - 59 años)": 602,
-                    "Juventud (18 - 28 años)": 93,
+                    "Juventud (18 - 28 años)": 94,
                     "Vejez (60 años o más)": 61
                 },
                 "Comuna": {
@@ -36176,7 +36176,7 @@
                     "C.Alirio Mora": 0,
                     "COMUNA 1": 14,
                     "COMUNA 10": 59,
-                    "COMUNA 11": 29,
+                    "COMUNA 11": 30,
                     "COMUNA 12": 16,
                     "COMUNA 13": 21,
                     "COMUNA 14": 13,
@@ -36221,23 +36221,23 @@
                     "Bachiller": 114,
                     "Ninguna": 2,
                     "Postgrado": 282,
-                    "Pregrado": 358
+                    "Pregrado": 359
                 }
             },
             "Detalle_Preguntas": {
-                "¿Se dio a conocer el objetivo de la capacitación?": 4.62037037037037,
-                "¿Se cumplió el objetivo de la capacitación?": 4.628306878306878,
-                "¿Los contenidos brindados fueron coherentes con el objetivo planteado?": 4.6005291005291005,
-                "¿Los temas se desarrollaron en el tiempo previsto?": 4.578042328042328,
-                "¿La capacitación aportó nuevos conceptos y/o técnicas que antes no conocía?": 4.658730158730159,
-                "¿Los conocimientos recibidos durante la capacitación le permitirán llevarlos a la práctica en su vida cotidiana?": 4.62962962962963,
-                "¿La metodología utilizada por el facilitador permitió el entendimiento de los contenidos?": 4.542328042328043,
-                "¿El facilitador demostró el dominio del tema brindado?": 4.554232804232805,
-                "¿Durante el desarrollo de la capacitación se propició la participación de los asistentes?": 4.427248677248677,
-                "¿Durante la capacitación se dio espacio para la solución de inquietudes?": 4.354497354497354,
-                "¿Cómo califica las condiciones del espacio físico o medio virtual en el que se desarrolló la capacitación?": 4.554232804232805,
-                "¿El material utilizado permitió el entendimiento del tema?": 4.576719576719577,
-                "En general, ¿Cómo se sintió con la actividad de capacitación realizada?": 4.550264550264551
+                "¿Se dio a conocer el objetivo de la capacitación?": 4.620871862615588,
+                "¿Se cumplió el objetivo de la capacitación?": 4.628797886393659,
+                "¿Los contenidos brindados fueron coherentes con el objetivo planteado?": 4.601056803170409,
+                "¿Los temas se desarrollaron en el tiempo previsto?": 4.578599735799207,
+                "¿La capacitación aportó nuevos conceptos y/o técnicas que antes no conocía?": 4.659180977542933,
+                "¿Los conocimientos recibidos durante la capacitación le permitirán llevarlos a la práctica en su vida cotidiana?": 4.6301188903566715,
+                "¿La metodología utilizada por el facilitador permitió el entendimiento de los contenidos?": 4.542932628797886,
+                "¿El facilitador demostró el dominio del tema brindado?": 4.554821664464994,
+                "¿Durante el desarrollo de la capacitación se propició la participación de los asistentes?": 4.428005284015852,
+                "¿Durante la capacitación se dio espacio para la solución de inquietudes?": 4.355350066050198,
+                "¿Cómo califica las condiciones del espacio físico o medio virtual en el que se desarrolló la capacitación?": 4.554821664464994,
+                "¿El material utilizado permitió el entendimiento del tema?": 4.577278731836196,
+                "En general, ¿Cómo se sintió con la actividad de capacitación realizada?": 4.550858652575958
             },
             "Registros_Crudos": [
                 {
@@ -50899,6 +50899,26 @@
                     "¿Cómo califica las condiciones del espacio físico o medio virtual en el que se desarrolló la capacitación?": 4,
                     "¿El material utilizado permitió el entendimiento del tema?": 4,
                     "En general, ¿Cómo se sintió con la actividad de capacitación realizada?": 4
+                },
+                {
+                    "Sexo": "Femenino",
+                    "Curso de vida": "Juventud (18 - 28 años)",
+                    "Perfil": "Área de la salud",
+                    "Comuna_Unificada": "COMUNA 11",
+                    "Escolaridad": "Pregrado",
+                    "¿Se dio a conocer el objetivo de la capacitación?": 5,
+                    "¿Se cumplió el objetivo de la capacitación?": 5,
+                    "¿Los contenidos brindados fueron coherentes con el objetivo planteado?": 5,
+                    "¿Los temas se desarrollaron en el tiempo previsto?": 5,
+                    "¿La capacitación aportó nuevos conceptos y/o técnicas que antes no conocía?": 5,
+                    "¿Los conocimientos recibidos durante la capacitación le permitirán llevarlos a la práctica en su vida cotidiana?": 5,
+                    "¿La metodología utilizada por el facilitador permitió el entendimiento de los contenidos?": 5,
+                    "¿El facilitador demostró el dominio del tema brindado?": 5,
+                    "¿Durante el desarrollo de la capacitación se propició la participación de los asistentes?": 5,
+                    "¿Durante la capacitación se dio espacio para la solución de inquietudes?": 5,
+                    "¿Cómo califica las condiciones del espacio físico o medio virtual en el que se desarrolló la capacitación?": 5,
+                    "¿El material utilizado permitió el entendimiento del tema?": 5,
+                    "En general, ¿Cómo se sintió con la actividad de capacitación realizada?": 5
                 },
                 {
                     "Sexo": "Femenino",
