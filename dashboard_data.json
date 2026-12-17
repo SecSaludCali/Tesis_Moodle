@@ -1,7 +1,7 @@
 {
     "metadata": {
         "total_cursos_analizados": 65,
-        "total_encuestas_historicas": 4576,
+        "total_encuestas_historicas": 4577,
         "total_estudiantes_unicos": 8741,
         "cursos_activos": 17
     },
@@ -12,11 +12,11 @@
     "demografia_global": {
         "Sexo": {
             "Femenino": 3360,
-            "Masculino": 1211,
+            "Masculino": 1212,
             "Intersexual": 5
         },
         "Perfil": {
-            "Área de la salud": 3150,
+            "Área de la salud": 3151,
             "Estudiante": 971,
             "Otro": 455
         },
@@ -24,7 +24,7 @@
             "Adultez (29 - 59 años)": 2614,
             "Adolescencia (12 - 17 años)": 971,
             "Juventud (18 - 28 años)": 809,
-            "Vejez (60 años o más)": 182
+            "Vejez (60 años o más)": 183
         },
         "Comuna": {
             "COMUNA 17": 504,
@@ -42,7 +42,7 @@
             "COMUNA 21": 139,
             "COMUNA 11": 137,
             "COMUNA 3": 131,
-            "COMUNA 12": 127,
+            "COMUNA 12": 128,
             "COMUNA 22": 127,
             "COMUNA 7": 126,
             "COMUNA 13": 125,
@@ -92,7 +92,7 @@
         },
         "Escolaridad": {
             "Pregrado": 1976,
-            "Bachiller": 1372,
+            "Bachiller": 1373,
             "Postgrado": 1144,
             "Ninguna": 84
         }
@@ -62754,36 +62754,36 @@
             "Nombre_Curso": "PROCESO FORMATIVO EN SALUD MENTAL (COMUNA 12) - 2026 - 01",
             "ID_Moodle_Original": "pfsmc12_012026",
             "Total_Inscritos": 48,
-            "Tasa_Finalizacion_%": 8.3,
-            "Tasa_Abandono_%": 45.8,
+            "Tasa_Finalizacion_%": 12.5,
+            "Tasa_Abandono_%": 41.7,
             "Tasa_Inactividad_%": 45.8,
-            "Tiempo_Maximo_Dias": 0.4,
+            "Tiempo_Maximo_Dias": 0.9,
             "Es_Activo": true,
-            "Total_Encuestas": 1.0,
-            "ISG_Promedio": 4.538461538461538,
+            "Total_Encuestas": 2.0,
+            "ISG_Promedio": 4.769230769230769,
             "ICD_Promedio": 5.0,
             "IUP_Promedio": 5.0,
-            "UX_Promedio": 4.5,
+            "UX_Promedio": 4.75,
             "e_NPS": 100.0,
-            "Salud_Curso_CHS": 59.6,
+            "Salud_Curso_CHS": 63.1,
             "Curso_Base": "PROCESO FORMATIVO EN SALUD MENTAL (COMUNA 12)",
             "Edicion": "2026 - Cohorte 1",
             "Demografia": {
                 "Sexo": {
                     "Femenino": 1,
                     "Intersexual": 0,
-                    "Masculino": 0
+                    "Masculino": 1
                 },
                 "Perfil": {
                     "Estudiante": 0,
                     "Otro": 1,
-                    "Área de la salud": 0
+                    "Área de la salud": 1
                 },
                 "Edad": {
                     "Adolescencia (12 - 17 años)": 0,
                     "Adultez (29 - 59 años)": 1,
                     "Juventud (18 - 28 años)": 0,
-                    "Vejez (60 años o más)": 0
+                    "Vejez (60 años o más)": 1
                 },
                 "Comuna": {
                     "-": 0,
@@ -62809,7 +62809,7 @@
                     "COMUNA 1": 0,
                     "COMUNA 10": 0,
                     "COMUNA 11": 0,
-                    "COMUNA 12": 1,
+                    "COMUNA 12": 2,
                     "COMUNA 13": 0,
                     "COMUNA 14": 0,
                     "COMUNA 15": 0,
@@ -62850,14 +62850,14 @@
                     "palmira ": 0
                 },
                 "Escolaridad": {
-                    "Bachiller": 1,
+                    "Bachiller": 2,
                     "Ninguna": 0,
                     "Postgrado": 0,
                     "Pregrado": 0
                 }
             },
             "Detalle_Preguntas": {
-                "¿Se dio a conocer el objetivo de la capacitación?": 1.0,
+                "¿Se dio a conocer el objetivo de la capacitación?": 3.0,
                 "¿Se cumplió el objetivo de la capacitación?": 5.0,
                 "¿Los contenidos brindados fueron coherentes con el objetivo planteado?": 5.0,
                 "¿Los temas se desarrollaron en el tiempo previsto?": 5.0,
@@ -62865,9 +62865,9 @@
                 "¿Los conocimientos recibidos durante la capacitación le permitirán llevarlos a la práctica en su vida cotidiana?": 5.0,
                 "¿La metodología utilizada por el facilitador permitió el entendimiento de los contenidos?": 5.0,
                 "¿El facilitador demostró el dominio del tema brindado?": 5.0,
-                "¿Durante el desarrollo de la capacitación se propició la participación de los asistentes?": 4.0,
+                "¿Durante el desarrollo de la capacitación se propició la participación de los asistentes?": 4.5,
                 "¿Durante la capacitación se dio espacio para la solución de inquietudes?": 5.0,
-                "¿Cómo califica las condiciones del espacio físico o medio virtual en el que se desarrolló la capacitación?": 4.0,
+                "¿Cómo califica las condiciones del espacio físico o medio virtual en el que se desarrolló la capacitación?": 4.5,
                 "¿El material utilizado permitió el entendimiento del tema?": 5.0,
                 "En general, ¿Cómo se sintió con la actividad de capacitación realizada?": 5.0
             },
@@ -62889,6 +62889,26 @@
                     "¿Durante el desarrollo de la capacitación se propició la participación de los asistentes?": 4,
                     "¿Durante la capacitación se dio espacio para la solución de inquietudes?": 5,
                     "¿Cómo califica las condiciones del espacio físico o medio virtual en el que se desarrolló la capacitación?": 4,
+                    "¿El material utilizado permitió el entendimiento del tema?": 5,
+                    "En general, ¿Cómo se sintió con la actividad de capacitación realizada?": 5
+                },
+                {
+                    "Sexo": "Masculino",
+                    "Curso de vida": "Vejez (60 años o más)",
+                    "Perfil": "Área de la salud",
+                    "Comuna_Unificada": "COMUNA 12",
+                    "Escolaridad": "Bachiller",
+                    "¿Se dio a conocer el objetivo de la capacitación?": 5,
+                    "¿Se cumplió el objetivo de la capacitación?": 5,
+                    "¿Los contenidos brindados fueron coherentes con el objetivo planteado?": 5,
+                    "¿Los temas se desarrollaron en el tiempo previsto?": 5,
+                    "¿La capacitación aportó nuevos conceptos y/o técnicas que antes no conocía?": 5,
+                    "¿Los conocimientos recibidos durante la capacitación le permitirán llevarlos a la práctica en su vida cotidiana?": 5,
+                    "¿La metodología utilizada por el facilitador permitió el entendimiento de los contenidos?": 5,
+                    "¿El facilitador demostró el dominio del tema brindado?": 5,
+                    "¿Durante el desarrollo de la capacitación se propició la participación de los asistentes?": 5,
+                    "¿Durante la capacitación se dio espacio para la solución de inquietudes?": 5,
+                    "¿Cómo califica las condiciones del espacio físico o medio virtual en el que se desarrolló la capacitación?": 5,
                     "¿El material utilizado permitió el entendimiento del tema?": 5,
                     "En general, ¿Cómo se sintió con la actividad de capacitación realizada?": 5
                 }
@@ -76541,8 +76561,8 @@
             "ID_Moodle_Original": "smuniversidad_012026",
             "Total_Inscritos": 223,
             "Tasa_Finalizacion_%": 17.0,
-            "Tasa_Abandono_%": 11.7,
-            "Tasa_Inactividad_%": 71.3,
+            "Tasa_Abandono_%": 12.1,
+            "Tasa_Inactividad_%": 70.9,
             "Tiempo_Maximo_Dias": 48.1,
             "Es_Activo": true,
             "Total_Encuestas": 36.0,
