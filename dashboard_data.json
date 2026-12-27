@@ -3,7 +3,7 @@
         "total_cursos_analizados": 65,
         "total_encuestas_historicas": 4579,
         "total_estudiantes_unicos": 8741,
-        "cursos_activos": 14
+        "cursos_activos": 11
     },
     "kpis_globales": {
         "chs_promedio_secretaria": 60.2,
@@ -38184,7 +38184,7 @@
             "Tasa_Abandono_%": 1.3,
             "Tasa_Inactividad_%": 95.1,
             "Tiempo_Maximo_Dias": 35.9,
-            "Es_Activo": true,
+            "Es_Activo": false,
             "Total_Encuestas": 8.0,
             "ISG_Promedio": 4.923076923076923,
             "ICD_Promedio": 4.875,
@@ -60480,7 +60480,7 @@
             "Tasa_Abandono_%": 3.6,
             "Tasa_Inactividad_%": 92.2,
             "Tiempo_Maximo_Dias": 35.5,
-            "Es_Activo": true,
+            "Es_Activo": false,
             "Total_Encuestas": 10.0,
             "ISG_Promedio": 4.823076923076924,
             "ICD_Promedio": 4.766666666666667,
@@ -62606,7 +62606,7 @@
             "Tasa_Abandono_%": 0.0,
             "Tasa_Inactividad_%": 95.8,
             "Tiempo_Maximo_Dias": 35.5,
-            "Es_Activo": true,
+            "Es_Activo": false,
             "Total_Encuestas": 9.0,
             "ISG_Promedio": 4.871794871794872,
             "ICD_Promedio": 4.888888888888889,
