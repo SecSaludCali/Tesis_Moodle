@@ -1,12 +1,12 @@
 {
     "metadata": {
-        "total_cursos_analizados": 65,
+        "total_cursos_analizados": 64,
         "total_encuestas_historicas": 4579,
         "total_estudiantes_unicos": 8741,
-        "cursos_activos": 11
+        "cursos_activos": 10
     },
     "kpis_globales": {
-        "chs_promedio_secretaria": 60.2,
+        "chs_promedio_secretaria": 61.0,
         "nps_global": 75.0
     },
     "demografia_global": {
@@ -25865,48 +25865,6 @@
                     "En general, ¿Cómo se sintió con la actividad de capacitación realizada?": 5
                 }
             ]
-        },
-        {
-            "Nombre_Curso": "PROCESO DE INDUCCIÓN DEL PROGRAMA DE SALUD MENTAL Y CONVIVENCIA SOCIAL - 2026 - 01",
-            "ID_Moodle_Original": "insm_012026",
-            "Total_Inscritos": 26,
-            "Tasa_Finalizacion_%": 7.7,
-            "Tasa_Abandono_%": 3.8,
-            "Tasa_Inactividad_%": 88.5,
-            "Tiempo_Maximo_Dias": 0.0,
-            "Es_Activo": true,
-            "Total_Encuestas": 0.0,
-            "ISG_Promedio": 0.0,
-            "ICD_Promedio": 0.0,
-            "IUP_Promedio": 0.0,
-            "UX_Promedio": 0.0,
-            "e_NPS": 0.0,
-            "Salud_Curso_CHS": 7.7,
-            "Curso_Base": "PROCESO DE INDUCCIÓN DEL PROGRAMA DE SALUD MENTAL Y CONVIVENCIA SOCIAL",
-            "Edicion": "2026 - Cohorte 1",
-            "Demografia": {
-                "Sexo": {},
-                "Perfil": {},
-                "Edad": {},
-                "Comuna": {},
-                "Escolaridad": {}
-            },
-            "Detalle_Preguntas": {
-                "¿Se dio a conocer el objetivo de la capacitación?": 0.0,
-                "¿Se cumplió el objetivo de la capacitación?": 0.0,
-                "¿Los contenidos brindados fueron coherentes con el objetivo planteado?": 0.0,
-                "¿Los temas se desarrollaron en el tiempo previsto?": 0.0,
-                "¿La capacitación aportó nuevos conceptos y/o técnicas que antes no conocía?": 0.0,
-                "¿Los conocimientos recibidos durante la capacitación le permitirán llevarlos a la práctica en su vida cotidiana?": 0.0,
-                "¿La metodología utilizada por el facilitador permitió el entendimiento de los contenidos?": 0.0,
-                "¿El facilitador demostró el dominio del tema brindado?": 0.0,
-                "¿Durante el desarrollo de la capacitación se propició la participación de los asistentes?": 0.0,
-                "¿Durante la capacitación se dio espacio para la solución de inquietudes?": 0.0,
-                "¿Cómo califica las condiciones del espacio físico o medio virtual en el que se desarrolló la capacitación?": 0.0,
-                "¿El material utilizado permitió el entendimiento del tema?": 0.0,
-                "En general, ¿Cómo se sintió con la actividad de capacitación realizada?": 0.0
-            },
-            "Registros_Crudos": []
         },
         {
             "Nombre_Curso": "INDUCCIÓN DEL TALENTO HUMANO DE LA LÍNEA 106 - 2026 - 01",
