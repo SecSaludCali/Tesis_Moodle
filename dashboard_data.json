@@ -3,7 +3,7 @@
         "total_cursos_analizados": 65,
         "total_encuestas_historicas": 4579,
         "total_estudiantes_unicos": 8741,
-        "cursos_activos": 11
+        "cursos_activos": 9
     },
     "kpis_globales": {
         "chs_promedio_secretaria": 60.2,
@@ -52234,7 +52234,7 @@
             "Tasa_Abandono_%": 3.8,
             "Tasa_Inactividad_%": 88.5,
             "Tiempo_Maximo_Dias": 0.0,
-            "Es_Activo": true,
+            "Es_Activo": false,
             "Total_Encuestas": 0.0,
             "ISG_Promedio": 0.0,
             "ICD_Promedio": 0.0,
@@ -87632,7 +87632,7 @@
             "Tasa_Abandono_%": 0.0,
             "Tasa_Inactividad_%": 0.0,
             "Tiempo_Maximo_Dias": 0.9,
-            "Es_Activo": true,
+            "Es_Activo": false,
             "Total_Encuestas": 1.0,
             "ISG_Promedio": 5.0,
             "ICD_Promedio": 5.0,
